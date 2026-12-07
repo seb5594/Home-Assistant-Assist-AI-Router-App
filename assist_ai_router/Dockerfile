@@ -2,7 +2,7 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25
 FROM ${BUILD_FROM}
 
 # renovate: datasource=pypi depName=litellm
-ARG LITELLM_VERSION=1.111.1
+ARG LITELLM_VERSION=1.112.2
 
 # renovate: datasource=pypi depName=mcp
 ARG MCP_VERSION=2.3.0
