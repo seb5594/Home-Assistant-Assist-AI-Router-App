@@ -1,2 +1,2 @@
-litellm[proxy]==1.112.2
+litellm[proxy]==1.113.1
 PyYAML==6.0.4
