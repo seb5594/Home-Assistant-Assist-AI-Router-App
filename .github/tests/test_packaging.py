@@ -22,6 +22,13 @@ class Packaging(unittest.TestCase):
         docker = (APP / "Dockerfile").read_text()
         self.assertIn("ARG BUILD_VERSION=" + VERSION, docker)
         self.assertIn("ARG LITELLM_VERSION=" + LITELLM_VERSION, docker)
+        dev_requirements = (ROOT / ".github/dev/requirements-dev.txt").read_text(
+            encoding="utf-8"
+        ).splitlines()
+        self.assertEqual(
+            [pin for pin in dev_requirements if pin.lower().startswith(("litellm[", "litellm=="))],
+            [f"litellm[proxy]=={LITELLM_VERSION}"],
+        )
         self.assertIn("ghcr.io/seb5594/home-assistant-base-python:", docker)
         self.assertEqual(cfg["ports"]["8000/tcp"], None)
         self.assertNotIn("8099/tcp", cfg["ports"])
