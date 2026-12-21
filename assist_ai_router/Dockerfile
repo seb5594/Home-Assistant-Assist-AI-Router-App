@@ -2,10 +2,10 @@ ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25
 FROM ${BUILD_FROM}
 
 # renovate: datasource=pypi depName=litellm
-ARG LITELLM_VERSION=1.114.1
+ARG LITELLM_VERSION=1.114.2
 
 # renovate: datasource=pypi depName=mcp
-ARG MCP_VERSION=2.3.0
+ARG MCP_VERSION=2.4.0
 RUN python -m pip install --no-cache-dir litellm==${LITELLM_VERSION} mcp==${MCP_VERSION}
 
 ARG BUILD_VERSION=2026.11.21.1
