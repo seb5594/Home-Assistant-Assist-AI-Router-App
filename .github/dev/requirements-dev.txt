@@ -1,2 +1,2 @@
-litellm[proxy]==1.114.1
-PyYAML==6.0.4
+litellm[proxy]==1.114.2
+PyYAML==6.0.5
