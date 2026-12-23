@@ -5,7 +5,7 @@ FROM ${BUILD_FROM}
 ARG LITELLM_VERSION=1.114.2
 
 # renovate: datasource=pypi depName=mcp
-ARG MCP_VERSION=2.4.0
+ARG MCP_VERSION=2.4.1
 RUN python -m pip install --no-cache-dir litellm==${LITELLM_VERSION} mcp==${MCP_VERSION}
 
 ARG BUILD_VERSION=2026.11.21.1
