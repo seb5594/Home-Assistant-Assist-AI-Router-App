@@ -2,7 +2,8 @@
 from .offers import offer
 
 VERSION = "2026.11.21.1"
-LITELLM_VERSION = "1.114.2"
+# renovate: datasource=pypi depName=litellm
+LITELLM_VERSION = "1.115.1"
 
 # Prefixes are LiteLLM SDK providers; model suggestions are editable examples, not free-tier claims.
 CATALOG = [
