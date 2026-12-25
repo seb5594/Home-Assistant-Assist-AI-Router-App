@@ -8,7 +8,7 @@ ARG LITELLM_VERSION=1.115.1
 ARG MCP_VERSION=2.4.1
 RUN python -m pip install --no-cache-dir litellm==${LITELLM_VERSION} mcp==${MCP_VERSION}
 
-ARG BUILD_VERSION=2026.11.21.1
+ARG BUILD_VERSION=2026.12.25
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \
     org.opencontainers.image.title="Home Assistant App: Assist AI Router" \
