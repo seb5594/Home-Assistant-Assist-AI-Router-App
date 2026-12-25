@@ -137,6 +137,18 @@
       "matchStrings": [
         "(?:ARG BUILD_FROM=|FROM |\"base_image\"\\s*:\\s*\")(?<depName>ghcr\\.io/seb5594/home-assistant-base(?:-python)?):(?<currentValue>[0-9][0-9a-z.\\-]+)(?:[\"\\s]|$)"
       ]
+    },
+    {
+      "description": "Keep the reviewed LiteLLM startup pin aligned with Dockerfile and test requirements",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^assist_ai_router\\/app\\/catalog\\.py$/"
+      ],
+      "datasourceTemplate": "pypi",
+      "depNameTemplate": "litellm",
+      "matchStrings": [
+        "# renovate: datasource=pypi depName=litellm\\s+LITELLM_VERSION\\s*=\\s*\"(?<currentValue>[^\"\\s]+)\""
+      ]
     }
   ]
 }
