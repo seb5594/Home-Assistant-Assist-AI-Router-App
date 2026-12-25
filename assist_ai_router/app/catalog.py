@@ -1,7 +1,7 @@
 """Starter profiles. Availability and free allowances belong to each account, never inferred."""
 from .offers import offer
 
-VERSION = "2026.11.21.1"
+VERSION = "2026.12.25"
 # renovate: datasource=pypi depName=litellm
 LITELLM_VERSION = "1.115.1"
 

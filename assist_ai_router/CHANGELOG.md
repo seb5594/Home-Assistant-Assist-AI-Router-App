@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.25
+
+* Update the reviewed LiteLLM SDK to 1.115.1 and MCP to 2.4.1.
+* Keep the startup version guard and synchronize the SDK pin with the runtime image and development tests through Renovate.
+* Refresh the web UI footer.
+
 ## 2026.11.21.1
 
 * 📌 Align the reviewed LiteLLM pin with the runtime image and test dependency at 1.110.2.
