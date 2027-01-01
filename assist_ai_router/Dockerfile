@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25-2026.12.0
 FROM ${BUILD_FROM}
 
 # renovate: datasource=pypi depName=litellm
@@ -8,7 +8,7 @@ ARG LITELLM_VERSION=1.115.1
 ARG MCP_VERSION=2.4.1
 RUN python -m pip install --no-cache-dir litellm==${LITELLM_VERSION} mcp==${MCP_VERSION}
 
-ARG BUILD_VERSION=2026.12.25
+ARG BUILD_VERSION=2027.01.01
 LABEL io.hass.version="${BUILD_VERSION}" \
     io.hass.type="addon" \
     org.opencontainers.image.title="Home Assistant App: Assist AI Router" \

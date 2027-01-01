@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.01.01
+
+* Update the Home Assistant base to Python 3.14 / Alpine 3.25, release 2026.12.0; retain the reviewed LiteLLM and MCP versions.
+
 ## 2026.12.25
 
 * Update the reviewed LiteLLM SDK to 1.115.1 and MCP to 2.4.1.
